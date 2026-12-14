@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.canilkl.com.br/sitemap.xml
