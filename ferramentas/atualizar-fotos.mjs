@@ -3,7 +3,7 @@
 // Como usar:
 //   1. Jogue as fotos novas em  fotos/spitz-branco/,  fotos/spitz-alemao/  ou  fotos/shih-tzu/  (qualquer nome).
 //      Spitz branco vai SEMPRE em  fotos/spitz-branco/ : o site mostra essa pasta antes dos outros Spitz.
-//   2. Rode:  node atualizar-fotos.mjs
+//   2. Na pasta do site, rode:  node ferramentas/atualizar-fotos.mjs
 //
 // As fotos viram  filhote-de-spitz-alemao-a-venda-01.jpg, -02.jpg ...  (sem nome do filhote)
 // e o arquivo fotos/fotos.js é regravado. O site mostra as fotos nessa ordem.
@@ -11,7 +11,7 @@ import { readdirSync, renameSync, writeFileSync } from 'node:fs';
 import { dirname, extname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const raiz = join(dirname(fileURLToPath(import.meta.url)), 'fotos');
+const raiz = join(dirname(fileURLToPath(import.meta.url)), '..', 'fotos');
 const racas = ['spitz-branco', 'spitz-alemao', 'shih-tzu'];
 const ehFoto = (f) => /\.(jpe?g|png|webp|avif)$/i.test(f);
 const lista = {};

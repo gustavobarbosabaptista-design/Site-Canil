@@ -16,7 +16,7 @@
   function alt(chave, i, outroNome) { return ALTS[i % 4].replace('{n}', nome(chave, outroNome)) + ' no Canil Kleine Lummel, Rio de Janeiro'; }
   function numero(arquivo) { var m = arquivo.match(/(\d+)\.[a-z]+$/); return m ? m[1] : ''; }
 
-  // Fotos dos filhotes: a lista vem de fotos/fotos.js (gerado por atualizar-fotos.mjs).
+  // Fotos dos filhotes: a lista vem de fotos/fotos.js (gerado por ferramentas/atualizar-fotos.mjs).
   // Cada foto leva um botão "Quero um assim", que já diz no WhatsApp qual foto a pessoa viu.
   document.querySelectorAll('[data-fotos]').forEach(function (alvo) {
     // data-fotos aceita várias pastas na ordem em que devem aparecer, ex.: "spitz-branco,spitz-alemao".
